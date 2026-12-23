@@ -31,7 +31,7 @@
 	},
 	"test": {
 		"pi": {
-			"commitDate": "2026-12-22T03:10:29Z",
+			"commitDate": "2026-12-23T23:59:21Z",
 			"attiny-controller": "3.10.1",
 			"audiobait": "3.0.1",
 			"cacophony-config": "1.8.1",
@@ -45,18 +45,18 @@
 			"thermal-uploader": "2.3.0"
 		},
 		"tc2": {
-			"commitDate": "2026-12-22T03:10:29Z",
-			"cacophony-config": "1.38.0",
-			"device-register": "1.8.0",
-			"event-reporter": "3.15.1",
-			"management-interface": "1.53.0",
+			"commitDate": "2026-12-23T23:59:21Z",
+			"cacophony-config": "1.38.1",
+			"device-register": "1.8.1",
+			"event-reporter": "3.15.2",
+			"management-interface": "1.53.1",
 			"modemd": "1.18.1",
 			"rpi-net-manager": "0.8.0",
-			"salt-updater": "0.10.1",
+			"salt-updater": "0.10.2",
 			"tc2-agent": "0.15.0",
 			"tc2-hat-controller": "0.38.0",
 			"classifier-pipeline": "0.0.80",
-			"thermal-uploader": "2.12.0"
+			"thermal-uploader": "2.12.1"
 		}
 	},
 	"dev": {
@@ -89,5 +89,5 @@
 			"thermal-uploader": "2.12.1"
 		}
 	},
-	"updated": "2026-12-23T20:24:37.691Z"
+	"updated": "2026-12-23T23:59:43.796Z"
 }
